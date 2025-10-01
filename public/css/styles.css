@@ -1,0 +1,326 @@
+
+/* General */
+body {
+background: #fff url(../images/gradient.jpg) center top repeat;
+font-family: Tahoma,Arial, Tahoma, Helvetica, sans-serif;
+font-size: 0.8em;
+color: #32393d;
+}
+.printBody{
+	background:none!important;
+	margin:0px!important;
+}
+
+
+a {
+color: #196297;
+text-decoration: underline;
+}
+a:hover {
+color: #fe4819;
+}
+
+
+
+ul, ol {
+margin: 10px 0 10px 25px;
+padding: 0;
+}
+li {
+margin: 4px 0 4px 0;
+line-height: 1.4em;
+}
+ul li {
+list-style-type: disc;
+}
+
+
+
+
+input, textarea, select {
+color: #1e292b;
+font-size: 1em;
+font-weight: normal;
+font-family: Tahoma, Arial, Helvetica, sans-serif;
+background: #fff url(../images/bg_input.gif) 0 0 repeat-x;
+border: 1px solid #c4c4c4;
+padding: 3px;
+margin: 0 5px 0 0;
+}
+.Radio, .Checkbox {
+background-image: none;
+background-color: transparent;
+border:none;
+
+}
+
+textarea {
+overflow: auto;
+}
+select option {
+padding: 0 10px;
+}
+
+.Button { /* Submit */
+background: #32393d url(../images/button_bckgrnd.gif) 0 0 repeat-x;
+border: 1px solid #32393d;
+font-weight: normal;
+color: #fff;
+margin: 0 0 5px 0;
+padding: 2px 10px 2px 10px;
+vertical-align: top;
+cursor:pointer;
+
+}
+.Button:hover {
+
+background: #32393d url(../images/header_gradient-blue.gif) 0 0 repeat-x;
+
+color: #fff;
+
+
+} 
+
+
+/* Tables */
+table {
+/*width: 100%;*/
+/*border-collapse: collapse;*/
+padding: 0;
+border: 1px solid #c4c4c4;
+}
+
+
+td {
+padding: 6px 10px 6px 10px;
+vertical-align: top;
+}
+tr {
+background-color: #FFFFF2;
+border-bottom: 1px solid #E6E6E6;
+}
+.headrow {
+background-color: #FFFFF2;
+border-bottom: 1px solid #E6E6E6;
+font-weight:bold;
+}
+.row1 {
+background-color: #FFFFF2;
+border-bottom: 1px solid #E6E6E6;
+}
+.row2  {
+background-color: #F8FBFC;
+border-bottom: 1px solid #E6E6E6;
+
+}
+
+.present  {
+background-color: #228B22;
+
+}
+.absent  {
+background-color: #FF6347;
+
+}
+.weekoff{
+	background-color: #87CEFA;
+}
+.holiday{
+	background-color: #6ca4c8;
+}
+.leave{
+	background-color: #517b96;
+}
+
+.paidFeerow1,.paidFeerow2  {
+background-color: #228B22;
+
+}
+
+.failureFeerow1,.failureFeerow2  {
+background-color: #FF6347;
+
+}
+
+.failureFee  {
+background-color: #FF6347;
+border-bottom: 1px solid #E6E6E6;
+
+}
+
+.paidFees  {
+background-color: #F8FBFC;
+border-bottom: 1px solid #E6E6E6;
+
+}
+/* Pages Menu */
+#Menu {
+position: relative;
+clear: both;
+float: left;
+width: 100%;
+display: inline;
+z-index: 10;
+background: url(../images/bg_navi_sublist.gif) -5000px 0 no-repeat; /* Preloads dropdown bg */
+}
+#Menu ul { /* Top level list */
+margin: 0;
+padding: 0;
+list-style: none;
+}
+#Menu li { /* Top level list item */
+float: left;
+position: relative;
+margin: 0;
+padding: 0;
+list-style: none;
+background: url(../images/btn_navi_right.gif) 100% 0 no-repeat;
+}
+#Menu li.HasSubMenu { /* Top level list item with sub nav */
+background: url(../images/btn_navi_right_arrow.gif) 100% 0 no-repeat;
+}
+#Menu li a { /* List item link */
+display: block;
+height: 24px;
+color: #fff;
+font-size: 0.85em;
+font-weight: bold;
+text-decoration: none;
+padding: 6px 13px 0 13px;
+background: url(../images/btn_navi_left.gif) 0 0 no-repeat;
+
+}
+#Menu li.HasSubMenu a { /* List item link with sub nav */
+padding: 6px 23px 0 13px;
+}
+#Menu li.First a {
+background: url(../images/btn_navi_left_first.gif) 0 0 no-repeat;
+}
+#Menu li ul { /* Sub list */
+float: left;
+position: absolute;
+left: 0;
+top: 30px;
+width: 275px;
+display: none;
+text-align: left;
+background: url(../images/bg_navi_sublist.gif) 0 100% no-repeat;
+padding: 0 0 10px 0;
+z-index: 10;
+
+}
+#Menu li ul li { /* Sub list item */
+clear: both;
+color: white;
+text-align: left;
+background-image: none;
+}
+#Menu li ul li a { /* Sub list item link - Same width as li ul */
+color: #394852;
+padding: 2px 10px 0 10px;
+width: 138px;
+height: auto;
+font-weight: normal;
+font-size: 0.9em;
+background-image: none;
+
+}
+#Menu li ul li a:hover {
+text-decoration: underline;
+}
+#Menu li:hover { /* List item rollover */
+background-position: 100% -100px;
+}
+#Menu li:hover a, #Menu li.over a{ /* List item link rollover */
+background-position: 0 -100px;
+color: #394852;
+
+}
+#Menu li:hover ul, #Menu li.over ul {
+display: block;
+}
+/* Holly Hack. IE Requirement \*/
+* html #Menu ul li { float: left; height: 1%; }
+* html #Menu ul li a { height: 1%; }
+/* End */
+* html #Menu li:hover , * html #Menu li.over { /* List item link rollover */
+background-position: 100% -100px;
+}
+.headDiv
+{
+height:50px;
+}
+#content
+{
+min-height:450px;
+}
+.errormsg
+{
+color:#FF0000;
+}
+.alert{
+	margin: 0 0 0 20px;
+    padding: 3px 10px;
+    color: #FFF;
+    border-radius: 3px 4px 4px 3px;
+    background-color: #CE5454;
+    white-space: pre;
+    position: relative;
+    left: -15px;
+    z-index: 1;
+    transition: 0.15s ease-out
+} 
+
+.alert-error{
+	color: #E9EDEF;
+    background-color: rgba(231, 76, 60, 0.88);
+    border-color: rgba(231, 76, 60, 0.88)
+}
+.alert-success{
+	color: #ffffff;
+    background-color: rgba(38, 185, 154, 0.88);
+    border-color: rgba(38, 185, 154, 0.88)
+}
+
+.profileImg{
+	border-radius: 50%;
+}
+.print{
+float: right;
+}
+.printImg{
+	width: 15px;
+	cursor: pointer;
+}
+.printTable{
+	border:none;
+}
+.printTableTr{
+	background:none;
+}
+.printTableTd{
+	padding:0px!important; 
+}
+.timeTableHeading{
+	background:none;
+	text-align: center;
+	font-weight: bold;
+}
+.dayBookDate{
+	cursor: pointer;
+}
+a.download{
+	width: 25px;
+    height: 25px;
+    display:block;
+    border-radius: 50%;
+    background: url(../images/download.png) no-repeat 0 0;
+}
+.printDayBook td{
+	border-bottom:1px solid #E6E6E6;
+}
+.tc_inner{
+	width: 100% !important;
+	border:0px !important;
+}
+/* Outer Content Wrapper (Surrounds header & content) */

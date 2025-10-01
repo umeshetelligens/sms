@@ -1,0 +1,128 @@
+<?php
+$this->load->view('common/header');
+?>
+
+<div id="content" class="card-box">
+    <form name="submit" method="post" action="<?php echo SITE_ROOT_URL.$module_action; ?>">
+	<input type="hidden" name="<?php echo $this->security->get_csrf_token_name(); ?>" value="<?php echo $this->security->get_csrf_hash(); ?>">
+
+     <div class="inputForm">
+        <?php
+            $this->load->view('common/form_heading_msg');
+        ?>
+		<div class="well overhidden">
+			<div class="col-md-8 padding-0">
+				 <table class="table table-form" align="center" cellspacing="1" cellpadding="2" border="0">
+
+             <tr>
+                <td width="140"><label>Attendance Date:</label></td>
+                <td align="left"><div class="input-group"><input type="text" class="form-control" readonly="true" id="attendanceDate" name="attendanceDate" value="<?php echo $attendanceDate; ?>"><span class="input-group-addon"><img src="<?php echo SITE_ROOT_URL?>/public/images/calendar.jpg" style="cursor: pointer" onclick="setupCalendars('attendanceDate', 'attendanceDateImg')" id="attendanceDateImg" title="click to change date" /></span></div></td>
+            </tr>
+
+
+
+
+            <tr>
+                <td colspan="2">
+                    <?php
+                    if(check_module_action_access($actionLists, 'attendance/manage_staff_attendance_listing')){
+                    ?>
+                    <a href="<?php echo SITE_ROOT_URL;?>/attendance/manage_staff_attendance_listing/" class="cancelButton btn btn-grey">Back</a>
+                    <?php } 
+					
+					
+					
+					
+                    ?>
+<input type="submit" name="attendanceDateSubmit" class="btn btn-success" value="Submit">
+                    <br/>
+                </td>
+            </tr>
+
+        </table>
+			</div>
+		</div>
+       
+    
+    </div>
+
+
+
+    
+    
+    <?php
+    if(isset($data_records) && is_array($data_records) && count($data_records)>0)
+    {
+            ?>
+            <hr/>
+            
+
+    <div class="tableList">
+    <table class="table table-striped table-bordered jambo_table bulk_action" align="center" cellspacing="1" cellpadding="2" border="0">
+    <thead>
+    <tr class="headrow">
+    <td>S.N.</td>   
+    <td>Staff</td>
+    <td>Status</td>
+    <td>Comment</td>
+    <td><input type="submit" name="submitAttendance" class="btn btn-success" value="Update">
+	
+	<?php
+				  if(check_module_action_access($actionLists, 'attendance/upload_attendance')){
+                    ?>
+                    <a href="<?php echo SITE_ROOT_URL;?>/attendance/upload_attendance/" class="btn btn-success">Upload Attendance</a>
+                    <?php }  ?>
+					
+					
+        <br/><label id="selectAllLabel">
+                <input type="checkbox" id="check-all" checked="checked" name="check-all" onclick="check_uncheck_checkbox(this.checked);" class="flat selectAll" value="1" /> All</label>
+				
+				
+    </td>
+    </tr>
+</thead>
+            <?php
+            $counter=0;
+            foreach($data_records as $row)
+            {
+                if(empty($row['id']) && empty($row['staffStatus']))
+                    continue;
+
+                $counter++;
+                
+                
+                ?>
+                <tr class="<?php if($counter%2==0){echo "row1";}else {echo "row2";} ?>">
+                <td><?php echo $counter; ?></td>
+                <td><?php echo $row['name'].'('.$row['email'].')'; ?></td>
+                
+                
+                <td align="center">
+                    <select name="status_<?php echo $row['staffId']; ?>">
+                        <option value="1">P</option>
+                        <option value="0"<?php if(isset($row['status']) && $row['status']=='0'){echo 'selected=\'selected\'';} ?>>A</option>
+                    </select>    
+                </td>
+                <td align="center">
+                    <textarea name="comment_<?php echo $row['staffId']; ?>"><?php echo $row['comment']; ?></textarea>
+                </td>
+                <td><input type="checkbox" class="flat checkedClass" checked="checked" name="recordId[]" value="<?php echo $row['staffId']; ?>" /></td>
+                                        
+                </tr>
+                <?php
+            }
+
+            echo '  </table></div>';
+            
+            
+    }
+    ?>
+       
+  </form>
+</div>
+
+
+<?php
+$this->load->view('common/footer');
+?>
+

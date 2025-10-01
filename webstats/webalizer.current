@@ -1,0 +1,1002 @@
+# Webalizer V2.23-08 Incremental Data - 12/03/2018 12:00:00
+2018 12 3 12 0 0
+1162 1009 7 303 123 3 7618513 716 13 0 0 0
+3 1 300 1 3
+70 47 269466 2 37 5 0 0
+404 365 3577323 3 207 5 0 0
+688 597 3771724 3 472 3 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+90 71 650968 55 0 0
+50 50 295095 50 0 0
+105 94 645778 83 0 0
+66 61 559006 14 0 0
+89 74 684595 49 0 0
+68 65 338360 36 0 0
+326 258 1326324 140 0 0
+218 191 1927122 149 0 0
+143 140 1158278 135 0 0
+1 1 6224 1 0 0
+6 4 26763 4 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0
+0
+0
+1009
+0
+0
+0
+0
+0
+0
+0
+2
+114
+0
+9
+0
+0
+0
+0
+0
+0
+27
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1
+0
+0
+0
+0
+0
+# -urls- 
+/public/site_content/parent_images/200X200/demo_1.png
+1 1 0 20005 0 0 0 0
+/timetable/manage_lecture_attendance
+0 4 0 23022 0 0 0 0
+/conf/edit_class/4
+0 2 0 10737 0 0 0 0
+/conf/lecture_time_table_listing
+0 3 0 20105 1 1 0 0
+/staff/edit/40
+0 1 0 6618 0 0 0 0
+/conf/edit_lecture_time_table/2
+0 1 0 6822 1 0 0 0
+/public/new_theme_gen/assets/plugins/counterup/jquery.counterup.min.js
+0 1 0 925 0 0 0 0
+/msql/themes/pmahomme/img/b_tblanalyse.png
+1 1 0 516 0 0 0 0
+/msql/js/functions.js
+0 1 0 9398 0 0 0 0
+/public/new_theme_gen/assets/fonts/Material-Design-Iconic-Font.woff
+0 3 0 431792 0 0 0 0
+/transport/edit_payment_detail/4
+0 2 0 6003 0 0 0 0
+/student/listing_fee/21
+0 1 0 6778 0 0 0 0
+/msql/themes/pmahomme/img/b_tblops.png
+1 2 0 1786 0 0 0 0
+/msql/navigation.php
+0 8 0 33609 0 0 0 0
+/msql/themes/pmahomme/img/window-new.png
+1 1 0 866 0 0 0 0
+/public/new_theme_gen/assets/js/jquery.blockUI.js
+0 1 0 6942 0 0 0 0
+/public/new_theme_gen/assets/plugins/waypoints/lib/jquery.waypoints.js
+0 1 0 3949 0 0 0 0
+/staff/verify_otp
+0 6 0 15178 0 0 0 0
+/captcha_images/1543787995.1376.jpg
+1 1 0 4605 0 0 0 0
+/staff/login/assets/js/jquery.nicescroll.js
+0 6 0 22020 0 0 0 0
+/staff/login/assets/js/jquery.min.js
+0 6 0 22020 0 0 0 0
+/staff/listing/
+0 1 0 6858 0 0 0 0
+/student/listing
+0 62 0 397625 1 2 0 0
+/public/js/page_view.js
+0 1 0 888 0 0 0 0
+/msql/themes/pmahomme/img/b_sqlhelp.png
+1 2 0 1724 0 0 0 0
+/public/site_content/student_images/200X200/demo_10.jpg
+1 5 0 47092 0 0 0 0
+/account/update_fee_amount/39/43
+0 2 0 3429 0 0 0 0
+/captcha_images/1543637201.944.jpg
+1 1 0 4616 0 0 0 0
+/public/site_content/staff_images/200X200/demo_2.png
+1 1 0 36397 0 0 0 0
+/exam/class_exam_marks
+0 21 0 124850 0 0 0 0
+/msql/themes/pmahomme/img/b_import.png
+1 2 0 1824 0 0 0 0
+/staff/home/
+0 88 0 496673 0 0 0 0
+/conf/role_listing
+0 2 0 11278 0 0 0 0
+/msql/tbl_structure.php
+0 3 0 36393 0 0 0 0
+/public/site_content/parent_images/200X200/demo_4.png
+1 1 0 13761 0 0 0 0
+/conf/edit_class/6
+0 2 0 10719 0 0 0 0
+/conf/fee_listing
+0 7 0 44480 0 0 0 0
+/hostel_rooms/listing
+0 21 0 131852 0 0 0 0
+/public/new_theme_gen/assets/pages/jquery.dashboard_3.js
+0 1 0 914 0 0 0 0
+/student/student_details/20
+0 8 0 190153 0 0 0 0
+/public/new_theme_gen/assets/plugins/bootstrap-table/css/bootstrap-table.min.css
+0 1 0 2149 0 0 0 0
+/staff/login/assets/js/modernizr.min.js
+0 6 0 22013 0 0 0 0
+/public/new_theme_gen/assets/pages/jquery.bs-table.js
+0 1 0 1231 0 0 0 0
+/hostel/csv_export/10
+0 3 0 2656 0 0 0 0
+/staff/login/assets/js/jquery.blockUI.js
+0 6 0 22023 0 0 0 0
+/msql/themes/pmahomme/img/s_db.png
+1 2 0 1346 0 0 0 0
+/public/new_theme_gen/assets/js/bootstrap.min.js
+0 1 0 10183 0 0 0 0
+/msql/themes/pmahomme/img/database.png
+1 2 0 1346 0 0 0 0
+/parents/listing
+0 2 0 14652 0 0 0 0
+/public/site_content/parent_images/200X200/demo_3.PNG
+1 1 0 26121 0 0 0 0
+/staff/view/15
+0 2 0 11746 0 0 0 0
+/common/get_fee_day_book_head_detail/1/1541097000
+0 1 0 330 0 0 0 0
+/msql/themes/pmahomme/img/logo_left.png
+1 2 0 10511 0 0 0 0
+/public/new_theme_gen/assets/plugins/jquery-sparkline/jquery.sparkline.min.js
+0 1 0 13371 0 0 0 0
+/student/view/20
+0 1 0 6795 0 0 0 0
+/public/images/ajax-loader.gif
+1 2 0 1912 0 0 0 0
+/msql/themes/pmahomme/img/s_reload.png
+1 2 0 1782 0 0 0 0
+/public/site_content/student_images/200X200/demo_18.jpg
+1 1 0 19250 0 0 0 0
+/conf/add_leave
+0 12 0 76937 0 0 0 0
+/msql/db_sql.php
+0 1 0 3309 0 0 0 0
+/public/images/login.jpg
+1 3 0 533523 0 0 0 0
+/staff/login/
+0 10 0 37589 0 0 0 0
+/msql/themes/pmahomme/img/s_loggoff.png
+1 2 0 1942 0 0 0 0
+/public/new_theme_gen/assets/css/icons.css
+0 1 0 34590 0 0 0 0
+/public/js/common.js
+0 6 0 57177 0 0 0 0
+/public/new_theme_gen/assets/plugins/peity/jquery.peity.min.js
+0 1 0 2058 0 0 0 0
+/exam/listing_student/22
+0 1 0 6270 0 0 0 0
+/msql/themes/pmahomme/img/bd_ftext.png
+1 1 0 501 0 0 0 0
+/msql/themes/pmahomme/img/marked_bg.png
+1 1 0 1260 0 0 0 0
+/staff/view/16
+0 1 0 5874 0 0 0 0
+/msql/themes/pmahomme/img/b_drop.png
+1 1 0 998 0 0 0 0
+/staff/listing
+0 8 0 55790 0 0 0 0
+/msql/themes/pmahomme/img/b_selboard.png
+1 2 0 1962 0 0 0 0
+/msql/js/messages.php
+0 6 0 31644 0 0 0 0
+/msql/js/keyhandler.js
+0 1 0 827 0 0 0 0
+/conf/lecture_time_table_listing/40
+0 1 0 7024 0 0 0 0
+/public/new_theme_gen/assets/js/fastclick.js
+0 1 0 7958 0 0 0 0
+/public/js/calendar/jquery.datetimepicker.js
+0 2 0 32947 0 0 0 0
+/student/listing_fee/13
+0 1 0 6821 0 0 0 0
+/msql/themes/pmahomme/img/s_status.png
+1 2 0 1912 0 0 0 0
+/msql/themes/pmahomme/img/b_chart.png
+1 2 0 1648 0 0 0 0
+/msql/js/jquery/jquery-ui-1.8.custom.js
+0 1 0 48806 0 0 0 0
+/conf/fee_head_listing
+0 1 0 5456 0 0 0 0
+/public/new_theme_gen/assets/css/bootstrap.min.css.map
+0 2 0 203918 0 0 0 0
+/public/site_content/parent_images/200X200/demo_9.PNG
+1 1 0 37022 0 0 0 0
+/msql/themes/pmahomme/img/s_asc.png
+1 2 0 966 0 0 0 0
+/msql/phpmyadmin.css.php
+0 24 0 165088 0 0 0 0
+/msql/tbl_alter.php
+0 2 0 19721 0 0 0 0
+/public/site_content/staff_images/200X200/demo_1.png
+1 3 0 95364 0 0 0 0
+/tasks/listing
+0 1 0 5220 0 1 0 0
+/conf/add_ay
+0 4 0 21913 0 0 0 0
+/public/new_theme_gen/assets/js/jquery.slimscroll.js
+0 1 0 4160 0 0 0 0
+/attendance/class_attendance_manager_listing/
+0 1 0 6104 0 0 0 0
+/public/images/demo_logo.jpg
+1 3 0 11185 0 0 0 0
+/msql/js/sql.js
+0 1 0 4518 0 0 0 0
+/public/js/conf_jquery_form_validation.js
+0 6 0 36510 0 0 0 0
+/exam/add
+0 7 0 45890 0 0 0 0
+/msql/js/jquery/jquery-1.4.4.js
+0 1 0 27226 0 0 0 0
+/msql/themes/pmahomme/img/b_index.png
+1 1 0 1020 0 0 0 0
+/public/new_theme_gen/assets/js/jquery.core.js
+0 1 0 2854 0 0 0 0
+/msql/themes/pmahomme/img/s_tbl.png
+1 1 0 997 0 0 0 0
+/student/edit/20
+0 1 0 7312 0 0 0 0
+/conf/leave_type_listing/
+0 1 0 5529 0 0 0 0
+/hostel/csv_export
+0 1 0 1655 0 0 0 0
+/public/new_theme_gen/assets/js/jquery.nicescroll.js
+0 1 0 16527 0 0 0 0
+/hostel_room_allotment/listing
+0 17 0 120194 0 0 0 0
+/msql/themes/pmahomme/img/s_success.png
+1 2 0 1640 0 0 0 0
+/account/update_fee_amount/40/45
+0 1 0 1634 0 0 0 0
+/msql/themes/pmahomme/img/more.png
+1 1 0 837 0 0 0 0
+/conf/edit_class/1
+0 2 0 10727 0 0 0 0
+/public/theme_gen/vendors/font-awesome/css/font-awesome.css
+0 1 0 7486 0 0 0 0
+/staff/education_details/40
+0 3 0 21423 0 0 0 0
+/msql/themes/pmahomme/img/b_search.png
+1 2 0 1796 0 0 0 0
+/msql/themes/pmahomme/img/b_export.png
+1 2 0 1848 0 0 0 0
+/public/images/calendar.jpg
+1 3 0 2724 0 0 0 0
+/msql/themes/pmahomme/img/b_home.png
+1 2 0 2179 0 0 0 0
+/public/new_theme_gen/assets/css/components.css
+0 1 0 9326 0 0 0 0
+/msql/themes/pmahomme/img/b_snewtbl.png
+1 2 0 2032 0 0 0 0
+/conf/fee_listing/
+0 2 0 12965 0 0 0 0
+/public/new_theme_gen/assets/js/jquery.min.js
+0 2 0 59816 0 0 0 0
+/staff/login/assets/js/fastclick.js
+0 6 0 22023 0 0 0 0
+/timetable/staff/19
+0 1 0 6431 0 0 0 0
+/attendance/add_class_attendance_manager
+0 1 0 5706 0 0 0 0
+/exam/listing
+0 5 0 36725 0 0 0 0
+/common/get_fee_day_book_head_detail/1/1541097000/6
+0 1 0 352 0 0 0 0
+/public/site_content/student_images/200X200/demo_24.jpg
+1 5 0 35367 0 0 0 0
+/staff/personal_details/19
+0 2 0 14615 0 0 0 0
+/hostel/csv_export/0
+0 2 0 3309 0 0 0 0
+/staff/login/assets/js/wow.min.js
+0 6 0 22020 0 0 0 0
+/conf/leave_listing
+0 4 0 21584 0 0 0 0
+/msql/themes/pmahomme/img/bd_primary.png
+1 1 0 595 0 0 0 0
+/msql/themes/pmahomme/img/s_theme.png
+1 2 0 2278 0 0 0 0
+/msql/js/pMap.js
+0 1 0 1139 0 0 0 0
+/msql/themes/pmahomme/img/s_desc.png
+1 2 0 966 0 0 0 0
+/account/view_invoice/18
+0 2 0 11668 0 0 0 0
+/conf/view_fee/1
+0 1 0 5391 0 0 0 0
+/public/js/studentAttandence.js
+0 1 0 3158 0 0 0 0
+/msql/themes/pmahomme/img/b_props.png
+1 2 0 1893 0 0 0 0
+/public/new_theme_gen/assets/css/core.css
+0 1 0 11675 0 0 0 0
+/hostel_room_allotment/add/1/
+0 3 0 23016 0 0 0 0
+/msql/themes/pmahomme/img/s_passwd.png
+1 2 0 1436 0 0 0 0
+/msql/themes/pmahomme/img/b_print.png
+1 1 0 1014 0 0 0 0
+/captcha_images/1543810290.1374.jpg
+1 1 0 4688 0 0 0 0
+/public/new_theme_gen/assets/js/detect.js
+0 1 0 1739 0 0 0 0
+/msql/main.php
+0 4 0 27956 0 0 0 0
+/staff/listing/20
+0 1 0 6706 0 0 0 0
+/public/new_theme_gen/assets/plugins/bootstrap-table/js/bootstrap-table.min.js
+0 1 0 14460 0 0 0 0
+/msql/themes/pmahomme/img/b_insrow.png
+1 2 0 1020 0 0 0 0
+/msql/themes/pmahomme/img/b_newtbl.png
+1 3 0 1824 0 0 0 0
+/msql/themes/pmahomme/img/s_replication.png
+1 2 0 1460 0 0 0 0
+/hostel/manage_floors/1
+0 4 0 25611 0 0 0 0
+/msql/favicon.ico
+0 1 0 19203 0 0 0 0
+/common/get_dropdown_child_value
+0 13 0 58687 1 0 0 0
+/staff/login/assets/js/bootstrap.min.js
+0 6 0 22020 0 0 0 0
+/conf/leave_type_listing
+0 2 0 11890 0 0 0 0
+/msql/themes/pmahomme/img/b_empty.png
+1 3 0 1938 0 0 0 0
+/staff/work_experiences/19
+0 3 0 18398 0 0 0 0
+/msql/themes/pmahomme/img/b_views.png
+1 2 0 1968 0 0 0 0
+/public/js/angular.js
+0 1 0 40756 0 0 0 0
+/msql/themes/pmahomme/img/s_rights.png
+1 2 0 1632 0 0 0 0
+/public/new_theme_gen/assets/js/jquery.validate.js
+0 2 0 26928 0 0 0 0
+/student/add
+0 2 0 12678 0 0 0 0
+/hostel/listing/10
+0 13 0 72871 0 0 0 0
+/msql/themes/pmahomme/img/s_lang.png
+1 2 0 2052 0 0 0 0
+/captcha_images/1543809896.8851.jpg
+1 1 0 4695 0 0 0 0
+/account/view_invoice/
+0 2 0 456 0 0 0 0
+/public/site_content/staff_images/200X200/demo_19.PNG
+1 2 0 74044 0 0 0 0
+/msql/themes/pmahomme/img/arrow_ltr.png
+1 1 0 466 0 0 0 0
+/public/js/menudrop.js
+0 3 0 1551 0 0 0 0
+/attendance/attendance_report
+0 1 0 6297 0 0 0 0
+/staff/personal_details/16
+0 5 0 37028 0 0 0 0
+/staff/edit/19
+0 1 0 6634 0 0 0 0
+/public/site_content/parent_images/200X200/demo_8.PNG
+1 1 0 26120 0 0 0 0
+/msql/themes/pmahomme/img/logo_right.png
+1 2 0 10412 0 0 0 0
+/msql/themes/pmahomme/img/b_select.png
+1 3 0 2889 0 0 0 0
+/hostel_room_allotment/add/3/
+0 7 0 54352 0 0 0 0
+/public/new_theme_gen/assets/fonts/glyphicons-halflings-regular.woff2
+0 2 0 36578 0 0 0 0
+/public/new_theme_gen/assets/css/pages.css
+0 1 0 8523 0 0 0 0
+/public/new_theme_gen/assets/pages/jquery.dashboard.js
+0 1 0 1240 0 0 0 0
+/public/new_theme_gen/assets/js/waves.js
+0 1 0 22913 0 0 0 0
+/msql/themes/pmahomme/img/s_process.png
+1 2 0 1590 0 0 0 0
+/conf/class_listing/
+0 7 0 38309 0 0 0 0
+/msql/themes/pmahomme/img/b_relations.png
+1 1 0 499 0 0 0 0
+/msql/js/common.js
+0 2 0 3568 0 0 0 0
+/msql/themes/pmahomme/img/s_sync.png
+1 2 0 1668 0 0 0 0
+/msql/themes/pmahomme/img/bd_empty.png
+1 3 0 1540 0 0 0 0
+/public/css/jquery.dataTables.css
+0 1 0 2739 0 0 0 0
+/msql/themes/pmahomme/img/b_engine.png
+1 2 0 1502 0 0 0 0
+/msql/js/update-location.js
+0 1 0 708 0 0 0 0
+/public/js/config_common.js
+0 1 0 498 0 0 0 0
+/msql/js/jquery/jquery.sprintf.js
+0 2 0 1672 0 0 0 0
+/msql/themes/pmahomme/img/input_bg.gif
+1 1 0 444 0 0 0 0
+/hostel/manage_floors/3
+0 8 0 51129 0 0 0 0
+/student/edit/31
+0 1 0 6483 0 0 0 0
+/public/new_theme_gen/assets/css/responsive.css
+0 1 0 1249 0 0 0 0
+/public/new_theme_gen/assets/fonts/fontawesome-webfont.woff2
+0 3 0 216475 0 0 0 0
+/timetable/staff_lecture_report_listing
+0 2 0 13015 0 1 0 0
+/attendance/class_attendance_manager_listing
+0 1 0 6104 0 0 0 0
+/conf/edit_class/2
+0 2 0 10729 0 0 0 0
+/conf/edit_role/1
+0 2 0 24663 0 0 0 0
+/student/listing/20
+0 8 0 57400 0 0 0 0
+/msql/themes/pmahomme/img/b_tblimport.png
+1 1 0 913 0 0 0 0
+/msql/js/navigation.js
+0 1 0 1308 0 0 0 0
+/public/js/jquery.dataTables.min.js
+0 1 0 27096 0 0 0 0
+/public/new_theme_gen/assets/css/bootstrap.min.css
+0 1 0 20082 0 0 0 0
+/msql/sql.php
+0 12 0 83192 0 0 0 0
+/student/student_details/31
+0 1 0 9067 0 0 0 0
+/msql/themes/pmahomme/img/b_more.png
+1 2 0 2572 0 0 0 0
+/timetable/lecture_attendance_listing
+0 10 0 62810 0 0 0 0
+/public/new_theme_gen/assets/plugins/jquery-knob/jquery.knob.js
+0 1 0 6373 0 0 0 0
+/student/listing/10
+0 7 0 48877 0 0 0 0
+/public/new_theme_gen/assets/js/wow.min.js
+0 1 0 2051 0 0 0 0
+/hostel/listing/
+0 2 0 13120 0 0 0 0
+/public/site_content/staff_images/200X200/demo_23.PNG
+1 1 0 26120 0 0 0 0
+/msql/themes/pmahomme/img/item_ltr.png
+1 2 0 888 0 0 0 0
+/staff/login/assets/js/detect.js
+0 6 0 22022 0 0 0 0
+/msql/themes/pmahomme/img/s_vars.png
+1 2 0 1772 0 0 0 0
+/conf/ay_listing
+0 3 0 18008 1 0 0 0
+/msql/themes/pmahomme/img/b_browse.png
+1 2 0 1698 0 0 0 0
+/captcha_images/1543714902.7797.jpg
+1 1 0 4664 0 0 0 0
+/public/js/controller.js
+0 1 0 6718 0 0 0 0
+/msql/themes/pmahomme/img/tab_hover_bg.png
+1 1 0 1562 0 0 0 0
+/staff/education_details/16
+0 1 0 7605 0 0 0 0
+/msql/themes/pmahomme/img/left_nav_bg.png
+1 2 0 994 0 0 0 0
+/staff/home
+0 4 0 22579 0 0 0 0
+/msql/themes/pmahomme/img/b_primary.png
+1 1 0 896 0 0 0 0
+/
+0 4 0 46789 0 0 0 0
+/transport/listing_fee_receipt
+0 2 0 14350 0 0 0 0
+/student/listing/30
+0 6 0 39737 0 0 0 0
+/msql/themes/pmahomme/img/b_edit.png
+1 1 0 727 0 0 0 0
+/msql/themes/pmahomme/img/bd_select.png
+1 3 0 2227 0 0 0 0
+/conf/edit_class/5
+0 2 0 10737 0 0 0 0
+/public/new_theme_gen/assets/plugins/raphael/raphael-min.js
+0 1 0 32458 0 0 0 0
+/public/site_content/student_images/200X200/demo_11.PNG
+1 1 0 37022 0 0 0 0
+/hostel/listing
+0 16 0 105529 0 0 0 0
+/msql/themes/pmahomme/img/s_asci.png
+1 2 0 982 0 0 0 0
+/public/js/jquery.table2excel.js
+0 1 0 1390 0 0 0 0
+/msql/themes/pmahomme/img/b_inline_edit.png
+1 2 0 1803 0 0 0 0
+/msql/themes/pmahomme/img/tab_bg.png
+1 2 0 884 0 0 0 0
+/staff/login/assets/js/jquery.slimscroll.js
+0 6 0 22019 0 0 0 0
+/msql/js/cross_framing_protection.js
+0 1 0 526 0 0 0 0
+/staff/login/assets/js/jquery.scrollTo.min.js
+0 6 0 22019 0 0 0 0
+/staff/login/assets/js/jquery.core.js
+0 6 0 22019 0 0 0 0
+/public/images/print.png
+1 1 0 2818 0 0 0 0
+/account/edit_payment_detail/40
+0 2 0 5328 0 0 0 0
+/staff/login/assets/js/jquery.app.js
+0 6 0 22016 0 0 0 0
+/hostel_room_allotment/csv_export
+0 7 0 9624 0 0 0 0
+/public/site_content/parent_images/200X200/demo_2.PNG
+1 1 0 29569 0 0 0 0
+/msql/themes/pmahomme/img/bd_browse.png
+1 3 0 1447 0 0 0 0
+/staff/education_details/15
+0 1 0 6772 0 0 0 0
+/msql/themes/pmahomme/img/s_notice.png
+1 2 0 1898 0 0 0 0
+/student/class_fees
+0 11 0 62839 0 0 0 0
+/public/new_theme_gen/assets/js/jquery.scrollTo.min.js
+0 1 0 1660 0 0 0 0
+/msql/themes/pmahomme/img/s_fulltext.png
+1 2 0 1052 0 0 0 0
+/account/add_account_group
+0 1 0 5432 0 0 0 0
+/account/account_group_listing
+0 1 0 6209 0 0 0 0
+/msql/themes/pmahomme/img/b_unique.png
+1 1 0 1760 0 0 0 0
+/public/js/select2.min.js
+0 1 0 19758 0 0 0 0
+/public/js/services.js
+0 1 0 1315 0 0 0 0
+/student/listing_fee/16
+0 1 0 7214 1 0 0 0
+/student/my_exam
+0 2 0 11810 0 0 0 0
+/student/listing_fee/4
+0 1 0 6823 0 0 0 0
+/staff/personal_details/15
+0 2 0 14458 0 0 0 0
+/staff/add
+0 6 0 38889 0 0 0 0
+/hostel_room_allotment/add/4/
+0 1 0 7438 0 0 0 0
+/staff/login/assets/js/waves.js
+0 6 0 22019 0 0 0 0
+/captcha_images/1543714143.8137.jpg
+1 1 0 4636 0 0 0 0
+/msql/
+0 13 0 24574 1 0 0 0
+/fees/daily_fee_collection_report
+0 7 0 50412 0 0 0 0
+/public/new_theme_gen/assets/js/jquery.app.js
+0 1 0 3191 0 0 0 0
+/transport/update_transport_fee_amount/1/1
+0 10 0 18712 0 0 0 0
+/msql/themes/pmahomme/img/s_host.png
+1 2 0 1901 0 0 0 0
+/msql/themes/pmahomme/img/b_sql.png
+1 2 0 2062 0 0 0 0
+/transport/update_transport_fee_amount/4/4
+0 2 0 3447 0 0 0 0
+/conf/edit_class/7
+0 4 0 21455 0 0 0 0
+/msql/themes/pmahomme/img/b_sbrowse.png
+1 2 0 1698 0 0 0 0
+/msql/themes/pmahomme/img/b_help.png
+1 1 0 1878 0 0 0 0
+/msql/themes/pmahomme/img/b_tblexport.png
+1 2 0 1849 0 0 0 0
+/student/listing/
+0 5 0 35726 0 0 0 0
+/public/css/calendar/jquery.datetimepicker.css
+0 2 0 7048 0 0 0 0
+/msql/themes/pmahomme/img/s_error.png
+1 1 0 984 0 0 0 0
+/student/edit/21
+0 1 0 6479 0 0 0 0
+/staff/login
+0 1 0 12462 1 0 0 0
+/student/edit/26
+0 1 0 6486 0 0 0 0
+/student/generate_tc
+0 15 0 85279 0 1 0 0
+/public/images/user_default.jpg
+1 1 0 2666 0 0 0 0
+/conf/edit_fee/5
+0 1 0 6257 0 0 0 0
+/exam/edit/22
+0 2 0 12825 0 0 0 0
+/public/new_theme_gen/assets/plugins/morris/morris.css
+0 1 0 586 0 0 0 0
+/public/css/select2.min.css
+0 1 0 2344 0 0 0 0
+/attendance/manage_student_daily_attendance
+0 13 0 75041 0 0 0 0
+/msql/db_structure.php
+0 3 0 41507 0 0 0 0
+/conf/class_listing
+0 2 0 10947 0 0 0 0
+/conf/add_leave_type
+0 2 0 10449 0 0 0 0
+/msql/js/db_structure.js
+0 2 0 2391 0 0 0 0
+/public/new_theme_gen/assets/plugins/morris/morris.min.js
+0 1 0 10370 0 0 0 0
+/msql/themes/pmahomme/img/b_docs.png
+1 2 0 2138 0 0 0 0
+/public/images/logo_d.png
+1 4 0 96478 0 0 0 0
+/public/new_theme_gen/assets/fonts/Simple-Line-Icons.ttf
+0 3 0 160889 0 0 0 0
+/student/edit/12
+0 2 0 13021 0 0 0 0
+/account/listing_fee_invoice
+0 3 0 22711 1 0 0 0
+/msql/import.php
+0 1 0 7996 0 0 0 0
+/public/site_content/student_images/200X200/demo_14.png
+1 2 0 48708 0 0 0 0
+# End Of Table - urls
+# -sites- (monthly)
+192.168.3.1
+0 510 427 2434328 5 1543838400 0 0
+/staff/work_experiences/19
+182.69.155.127
+0 1 1 2093 1 1543826550 0 0
+/msql/
+122.162.184.12
+0 259 234 1907175 2 1543744062 0 0
+/common/get_dropdown_child_value
+182.69.182.40
+0 245 215 1591841 1 1543815998 0 0
+-
+122.162.250.60
+0 25 24 145231 1 1543751421 0 0
+/account/update_fee_amount/40/45
+182.69.8.12
+0 120 107 1524917 2 1543749532 0 0
+/account/view_invoice/
+54.173.35.129
+0 2 1 12928 1 1543659955 0 0
+/staff/login
+# End Of Table - sites (monthly)
+# -sites- (daily)
+192.168.3.1
+0 442 381 2177790 1 1543838400 0 0
+/staff/work_experiences/19
+182.69.155.127
+0 1 1 2093 1 1543826550 0 0
+/msql/
+182.69.182.40
+0 245 215 1591841 1 1543815998 0 0
+-
+# End Of Table - sites (daily)
+# -referrers- 
+http://edu.ezeepea.in/timetable/staff_lecture_report_listing
+1 1
+http://edu.ezeepea.in/index.php/staff/personal_details/40
+1 3
+http://edu.ezeepea.in/msql/tbl_structure.php
+1 11
+http://edu.ezeepea.in/msql/index.php
+1 20
+http://edu.ezeepea.in/msql/sql.php
+1 23
+http://edu.ezeepea.in//conf/class_listing/
+1 7
+http://edu.ezeepea.in//staff/home
+1 13
+http://edu.ezeepea.in//student/generate_tc
+1 78
+http://edu.ezeepea.in//attendance/class_attendance_manager_listing/
+1 1
+http://edu.ezeepea.in/conf/fee_head_listing
+1 1
+http://edu.ezeepea.in/msql/tbl_alter.php
+1 5
+http://edu.ezeepea.in/msql/
+1 19
+http://edu.ezeepea.in//student/class_fees
+1 11
+http://edu.ezeepea.in//timetable/lecture_attendance_listing
+1 7
+http://edu.ezeepea.in//conf/lecture_time_table_listing
+1 3
+http://edu.ezeepea.in/student/listing/30
+1 7
+http://edu.ezeepea.in/student/listing
+1 30
+http://edu.ezeepea.in//staff/verify_otp
+1 161
+http://edu.ezeepea.in//staff/personal_details/15
+1 2
+http://edu.ezeepea.in//account/add_account_group
+1 1
+http://edu.ezeepea.in/attendance/class_attendance_manager_listing
+1 1
+http://edu.ezeepea.in//student/edit/20
+1 1
+http://edu.ezeepea.in//timetable/staff/19
+1 1
+http://edu.ezeepea.in//staff/add
+1 7
+http://edu.ezeepea.in/parents/listing
+1 15
+http://edu.ezeepea.in//conf/edit_class/1
+1 2
+http://edu.ezeepea.in//staff/view/16
+1 1
+http://edu.ezeepea.in/conf/role_listing
+1 2
+http://edu.ezeepea.in//student/edit/31
+1 2
+http://edu.ezeepea.in/index.php/student/student_details/31
+1 3
+http://edu.ezeepea.in//conf/view_fee/1
+1 1
+http://edu.ezeepea.in//conf/edit_role/1
+1 1
+http://edu.ezeepea.in//student/view/20
+1 1
+http://edu.ezeepea.in//transport/update_transport_fee_amount/1/1
+1 10
+http://edu.ezeepea.in//conf/edit_class/2
+1 2
+http://edu.ezeepea.in/conf/leave_type_listing
+1 2
+http://edu.ezeepea.in//timetable/staff_lecture_report_listing
+1 1
+http://edu.ezeepea.in//staff/listing/
+1 1
+http://edu.ezeepea.in//staff/education_details/40
+1 2
+http://edu.ezeepea.in/exam/class_exam_marks
+1 3
+http://edu.ezeepea.in/msql/db_structure.php
+1 46
+http://edu.ezeepea.in//conf/edit_class/7
+1 4
+http://edu.ezeepea.in//attendance/add_class_attendance_manager
+1 1
+http://edu.ezeepea.in//student/add
+1 3
+http://edu.ezeepea.in/msql/db_sql.php
+1 7
+http://edu.ezeepea.in/attendance/manage_student_daily_attendance
+1 3
+http://edu.ezeepea.in//hostel_room_allotment/listing
+1 29
+http://edu.ezeepea.in/conf/lecture_time_table_listing
+1 1
+http://edu.ezeepea.in/public/new_theme_gen/assets/css/bootstrap.min.css
+1 2
+- (Direct Request)
+0 61
+http://edu.ezeepea.in//staff/view/15
+1 1
+http://edu.ezeepea.in//staff/edit/40
+1 1
+http://edu.ezeepea.in/hostel/listing
+1 5
+http://edu.ezeepea.in//student/student_details/31
+1 1
+http://edu.ezeepea.in//hostel/manage_floors/1
+1 4
+http://edu.ezeepea.in//conf/edit_fee/5
+1 1
+http://edu.ezeepea.in//student/edit/26
+1 2
+http://edu.ezeepea.in//hostel/listing
+1 14
+http://edu.ezeepea.in//transport/update_transport_fee_amount/4/4
+1 1
+http://edu.ezeepea.in/transport/listing_fee_receipt
+1 5
+http://edu.ezeepea.in/staff/home/
+1 13
+http://edu.ezeepea.in//conf/edit_class/6
+1 2
+http://edu.ezeepea.in//conf/leave_type_listing/
+1 1
+http://edu.ezeepea.in//student/student_details/20
+1 12
+http://edu.ezeepea.in//staff/work_experiences/19
+1 2
+http://edu.ezeepea.in/exam/listing
+1 5
+http://edu.ezeepea.in/index.php/staff/education_details/40
+1 1
+http://edu.ezeepea.in//exam/edit/22
+1 2
+http://edu.ezeepea.in/hostel/listing/10
+1 7
+http://edu.ezeepea.in/staff/listing/20
+1 2
+http://edu.ezeepea.in//conf/add_ay
+1 6
+http://edu.ezeepea.in/student/listing/20
+1 10
+http://edu.ezeepea.in//student/listing
+1 37
+http://edu.ezeepea.in//staff/listing
+1 1
+http://edu.ezeepea.in//conf/edit_class/4
+1 2
+http://edu.ezeepea.in//student/listing_fee/21
+1 1
+http://edu.ezeepea.in/student/class_fees
+1 3
+http://edu.ezeepea.in//exam/add
+1 6
+http://edu.ezeepea.in//hostel_room_allotment/add/3/
+1 1
+http://edu.ezeepea.in/fees/daily_fee_collection_report
+1 4
+http://edu.ezeepea.in//conf/add_leave
+1 18
+http://edu.ezeepea.in//account/edit_payment_detail/40
+1 1
+http://edu.ezeepea.in/student/listing/10
+1 8
+http://edu.ezeepea.in//student/edit/21
+1 1
+http://edu.ezeepea.in//hostel/manage_floors/3
+1 8
+http://edu.ezeepea.in/msql/main.php
+1 38
+http://edu.ezeepea.in//fees/daily_fee_collection_report
+1 6
+http://edu.ezeepea.in//conf/fee_listing
+1 4
+http://edu.ezeepea.in//student/edit/12
+1 2
+http://edu.ezeepea.in//staff/edit/19
+1 2
+http://edu.ezeepea.in//staff/education_details/16
+1 4
+http://edu.ezeepea.in//exam/listing_student/22
+1 1
+http://edu.ezeepea.in/hostel/listing/
+1 4
+http://edu.ezeepea.in/account/account_group_listing
+1 1
+http://edu.ezeepea.in/msql/navigation.php
+1 35
+http://edu.ezeepea.in/account/listing_fee_invoice
+1 5
+http://edu.ezeepea.in/staff/login/
+1 106
+http://edu.ezeepea.in//conf/add_leave_type
+1 2
+http://edu.ezeepea.in//staff/personal_details/16
+1 8
+http://edu.ezeepea.in//attendance/manage_student_daily_attendance
+1 11
+http://edu.ezeepea.in//conf/fee_listing/
+1 2
+http://edu.ezeepea.in/student/my_exam
+1 2
+http://edu.ezeepea.in//account/update_fee_amount/39/43
+1 1
+http://edu.ezeepea.in//timetable/manage_lecture_attendance
+1 3
+http://edu.ezeepea.in/conf/leave_listing
+1 4
+http://edu.ezeepea.in//staff/personal_details/19
+1 2
+http://edu.ezeepea.in/conf/ay_listing
+1 3
+http://edu.ezeepea.in/conf/class_listing
+1 2
+http://edu.ezeepea.in//hostel_room_allotment/add/4/
+1 1
+http://edu.ezeepea.in/conf/lecture_time_table_listing/40
+1 1
+http://edu.ezeepea.in//hostel_rooms/listing
+1 22
+http://edu.ezeepea.in//account/view_invoice/18
+1 2
+http://edu.ezeepea.in/student/listing/
+1 11
+http://edu.ezeepea.in/public/new_theme_gen/assets/css/icons.css
+1 9
+http://edu.ezeepea.in//student/listing_fee/13
+1 3
+http://edu.ezeepea.in//exam/class_exam_marks
+1 18
+http://edu.ezeepea.in//staff/education_details/15
+1 1
+http://edu.ezeepea.in/msql/phpmyadmin.css.php
+1 20
+http://edu.ezeepea.in/staff/listing
+1 9
+http://edu.ezeepea.in//transport/edit_payment_detail/4
+1 1
+http://edu.ezeepea.in/timetable/lecture_attendance_listing
+1 2
+http://edu.ezeepea.in//conf/edit_class/5
+1 2
+http://edu.ezeepea.in/conf/fee_listing
+1 3
+# End Of Table - referrers
+# -agents- 
+Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.110 Safari/537.36
+0 510
+ia_archiver
+0 2
+Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.110 Safari/537.36
+0 650
+# End Of Table - agents
+# -search strings- 
+# End Of Table - search strings
+# -usernames- 
+# End Of Table - usernames

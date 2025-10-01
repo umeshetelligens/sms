@@ -1,0 +1,29 @@
+hostel_name,floor_name,floor_number,room_no,room_name,"Total Bed",Fee,"booked beds"
+"Boys Vinayak Hostel","Floor No 1",1,1003,Room1,"3 Bed",600000,",100303,,100302,,100301"
+"Boys Vinayak Hostel","Floor No 1",1,1002,Room2,Single,48000,",100201"
+"Ashirwad girls hostel","Floor No 1",1,1001,Room1,Single,48000,",100101"
+"Ashirwad girls hostel","Floor No 2",2,2002,Room2,"5 Bed",20000,",200102,,200101"
+"Boys Vinayak Hostel","Ground Floor",0,2,Room2,,809,",205"
+"Sharda Boys Hostel","Ground Floor",0,1,Room2,Single,48000,",101"
+"Sharda Boys Hostel","Ground Floor",0,2,Room1,Double,48000,
+"Sharda Boys Hostel","Ground Floor",0,3,Room2,Double,48000,
+"Puja Girls hostel","Floor No 1",1,1003,Room1,"3 Bed",48000,",100301,,100303"
+"Puja Girls hostel","Ground Floor",0,2,Room1,"6 Bed",48000,
+"Puja Girls hostel","Floor No 1",1,1002,Room2,"3 Bed",20000,
+"Puja Girls hostel","Floor No 1",1,1003,room3,Single,48000,
+"Puja Girls hostel","Floor No 1",1,1004,Room4,Double,30000,
+"Puja Girls hostel","Floor No 1",1,1005,Room5,"4 Bed",20000,
+"Puja Girls hostel","Floor No 1",1,1006,Room6,"3 Bed",48000,
+"Puja Girls hostel","Floor No 1",1,1007,Room7,Single,60000,
+"Puja Girls hostel","Floor No 1",1,1008,Room8,"6 Bed",20000,
+"Ashirwad girls hostel","Floor No 1",1,1002,12,Single,12,
+"Sudhir Hostel","Floor No 3",3,3001,1234,Single,12345,
+Hostel,"Ground Floor",0,2,Basic,"4 Bed",6000,",204,,203,,202,,201,,101"
+Hostel,"Floor No 1",1,1001,10,Double,343,
+"Kalyani Girls Hostel","Floor No 1",1,1001,"First Room",Single,15000,
+"Kalyani Girls Hostel","Floor No 1",1,1002,12,,6700,
+"Kalyani Girls Hostel","Floor No 1",1,1003,test,,12,
+"Kalyani Girls Hostel","Floor No 1",1,1004,test,Single,23000,
+"Kalyani Girls Hostel","Floor No 1",1,1005,15,Double,15000,",100502,,100501"
+Hostel,"Floor No 1",1,1002,Basic,"3 Bed",4800,
+Hostel,"Floor No 2",2,2001,Super,Single,10000,
